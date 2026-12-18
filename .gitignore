@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+venv/
+
+# Environment variables & secrets
+.env
+.env.local
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+tests/
+.pytest_cache/
